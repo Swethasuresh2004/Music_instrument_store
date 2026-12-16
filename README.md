@@ -3,7 +3,9 @@
 SQL project that designs a database for a music instrument store and answers business questions with queries.
 
 ## Database Tables
-music_store.sql
+- customers
+- instruments
+- orders
 
 ## Concepts Used
 - SELECT, WHERE, ORDER BY
